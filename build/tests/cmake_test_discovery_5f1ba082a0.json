@@ -1,0 +1,282 @@
+{
+  "tests": 54,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ArgParserTest",
+      "tests": 54,
+      "testsuite": [
+        {
+          "name": "EmptyParser",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 65
+        },
+        {
+          "name": "FlagArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 70
+        },
+        {
+          "name": "PositionalArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 86
+        },
+        {
+          "name": "RepeatedArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 97
+        },
+        {
+          "name": "ValidationFunctionSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 115
+        },
+        {
+          "name": "ValidationFunctionFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 128
+        },
+        {
+          "name": "HelpFlag",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 137
+        },
+        {
+          "name": "MixedArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 146
+        },
+        {
+          "name": "InvalidInteger",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 176
+        },
+        {
+          "name": "EmptyArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 186
+        },
+        {
+          "name": "ShortFlag",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 196
+        },
+        {
+          "name": "LongFlag",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 205
+        },
+        {
+          "name": "MultipleFlags",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 215
+        },
+        {
+          "name": "CustomValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 233
+        },
+        {
+          "name": "CustomValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 246
+        },
+        {
+          "name": "EdgeCases",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 255
+        },
+        {
+          "name": "NamedArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 267
+        },
+        {
+          "name": "RequiredNamedArgumentsProvided",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 280
+        },
+        {
+          "name": "RequiredNamedArgumentsMissing",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 290
+        },
+        {
+          "name": "MixedAllTypes",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 299
+        },
+        {
+          "name": "NamedArgumentValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 316
+        },
+        {
+          "name": "NamedArgumentValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 326
+        },
+        {
+          "name": "MixedFlagsNamedAndPositional",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 335
+        },
+        {
+          "name": "MultipleNamedArgumentCalls",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 352
+        },
+        {
+          "name": "EqualsSignSyntax",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 374
+        },
+        {
+          "name": "DuplicateSingleArgument",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 391
+        },
+        {
+          "name": "FloatValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 404
+        },
+        {
+          "name": "FloatValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 414
+        },
+        {
+          "name": "FloatVectorValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 423
+        },
+        {
+          "name": "FloatVectorValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 444
+        },
+        {
+          "name": "StringValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 453
+        },
+        {
+          "name": "StringValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 464
+        },
+        {
+          "name": "StringGracefulOverflow",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 474
+        },
+        {
+          "name": "StringVectorValidationSuccess",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 486
+        },
+        {
+          "name": "StringVectorValidationFailure",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 508
+        },
+        {
+          "name": "StringVectorLifetimes",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 518
+        },
+        {
+          "name": "MixedTypesWithValidation",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 546
+        },
+        {
+          "name": "PositionalFloatArguments",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 564
+        },
+        {
+          "name": "StructureBasedOptions",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 589
+        },
+        {
+          "name": "NestedStructureOptions",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 617
+        },
+        {
+          "name": "ComplexStructureWithMixedTypes",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 688
+        },
+        {
+          "name": "NargsOneOrMoreWithNoValues",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 767
+        },
+        {
+          "name": "NargsOneOrMoreWithSingleValue",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 776
+        },
+        {
+          "name": "NargsOneOrMoreWithMultipleValues",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 788
+        },
+        {
+          "name": "NamedNargsOneOrMoreWithNoValues",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 803
+        },
+        {
+          "name": "NamedNargsOneOrMoreWithValues",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 812
+        },
+        {
+          "name": "FunnyArgumentValue",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 831
+        },
+        {
+          "name": "CStyleIterationNamedInt",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 848
+        },
+        {
+          "name": "CStyleIterationNamedFloat",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 873
+        },
+        {
+          "name": "CStyleIterationNamedString",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 896
+        },
+        {
+          "name": "CStyleIterationPositionalInt",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 919
+        },
+        {
+          "name": "CStyleIterationPositionalString",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 938
+        },
+        {
+          "name": "CStyleIterationEmpty",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 961
+        },
+        {
+          "name": "CStyleIterationMixed",
+          "file": "C:\\Users\\TigerPlush\\Documents\\GitHub\\OPLab3\\tests\\argparser_tests.cpp",
+          "line": 976
+        }
+      ]
+    }
+  ]
+}

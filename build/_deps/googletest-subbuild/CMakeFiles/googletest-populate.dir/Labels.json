@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/4d78da9797f3f9d8178d9b6fd6928e7a/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/76148f71a1be40d86a340a84d9eba1e8/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/_deps/googletest-subbuild/CMakeFiles/bd3973113e3c096b2de091f352b46e93/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

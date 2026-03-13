@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\TigerPlush\Documents\GitHub\OPLab3\build\_deps\googletest-subbuild\CMakeFiles\4d78da9797f3f9d8178d9b6fd6928e7a\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F852667B-0E65-30DD-8A21-4296BE1F6259}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

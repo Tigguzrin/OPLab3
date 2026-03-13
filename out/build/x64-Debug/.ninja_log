@@ -1,0 +1,22 @@
+# ninja log v6
+13	108	7926964880882426	lib/CMakeFiles/argparser.dir/argparser.cpp.obj	6a4531d25fe9a253
+109	161	7926964881828947	lib/argparser.lib	8adb2598fe9a5218
+27	1423	7926101738480819	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	1314ee309d0103e4
+58	136	7926102789347556	lib/gtest.lib	10ed4f7b0ec02180
+12	2789	7926101738257758	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	cc8955e4df61ee1f
+110	2042	7926223749651980	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	d86e7f1caf443cd8
+137	179	7926102790215666	lib/gtest_main.lib	1dfa4d7215834832
+101	2454	7926223749516332	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock-all.cc.obj	f81e14c7fd3d6993
+86	2481	7926223749417380	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	25aaaeec80e0fc43
+77	3445	7926223749346581	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/__/googletest/src/gtest-all.cc.obj	76661fe22d4fbb1b
+94	3449	7926223749495100	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/__/googletest/src/gtest-all.cc.obj	d0c6e03d55e86fe4
+67	1636	7926917597153280	tests/CMakeFiles/argparser_tests.dir/argparser_tests.cpp.obj	de19df05431cbcf1
+161	689	7926964887546816	tests/argparser_tests.exe	9b4f382dfeee16c7
+161	689	7926964887546816	tests/argparser_tests[1]_tests.cmake	9b4f382dfeee16c7
+161	689	7926964887546816	C:/Users/TigerPlush/Documents/GitHub/LabsFor/Lab3/out/build/x64-Debug/tests/argparser_tests[1]_tests.cmake	9b4f382dfeee16c7
+74	452	7926971469537378	lib/CMakeFiles/argparser.dir/argparser.cpp.obj	6a4531d25fe9a253
+453	497	7926971473316761	lib/argparser.lib	8adb2598fe9a5218
+78	1915	7926971469599705	tests/CMakeFiles/argparser_tests.dir/argparser_tests.cpp.obj	de19df05431cbcf1
+1915	2357	7926971492271265	tests/argparser_tests.exe	9b4f382dfeee16c7
+1915	2357	7926971492271265	tests/argparser_tests[1]_tests.cmake	9b4f382dfeee16c7
+1915	2357	7926971492271265	C:/Users/TigerPlush/Documents/GitHub/LabsFor/Lab3/out/build/x64-Debug/tests/argparser_tests[1]_tests.cmake	9b4f382dfeee16c7

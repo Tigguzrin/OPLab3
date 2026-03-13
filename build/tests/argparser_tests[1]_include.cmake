@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/tests/argparser_tests[1]_tests.cmake")
+  include("C:/Users/TigerPlush/Documents/GitHub/OPLab3/build/tests/argparser_tests[1]_tests.cmake")
+else()
+  add_test(argparser_tests_NOT_BUILT argparser_tests_NOT_BUILT)
+endif()
